@@ -1,0 +1,113 @@
+/* Estilo para o corpo da página */
+body {
+    background-color: #121212; /* Fundo cinza quase preto (estilo Dark Mode) */
+    color: #e0e0e0;            /* Texto cinza claro para não cansar a vista */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 40px;
+    line-height: 1.6;
+}
+
+/* Estilo para os títulos */
+h1 {
+    color: #00ff41; /* Verde "Matrix/Terminal" para destacar */
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #00d4ff; /* Azul neon para as subseções */
+}
+
+/* Estilo para a lista de hardware */
+ul {
+    background: #1e1e1e;
+    padding: 20px 40px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    list-style-type: square;
+}
+
+li strong {
+    color: #ff9f43; /* Laranja para destacar os nomes das peças */
+}.foto-hardware {
+    max-width: 400px;      /* Define uma largura máxima */
+    height: auto;          /* Mantém a proporção da foto */
+    border: 3px solid #00d4ff; /* Adiciona uma borda azul neon */
+    border-radius: 12px;   /* Deixa as pontas arredondadas */
+    margin-top: 20px;
+    display: block;        /* Garante que ela ocupe o espaço dela sozinha */
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.3); /* Um brilho leve ao redor */
+}/* Centraliza o botão e dá um espaço */
+.container-botao {
+    margin-top: 30px;
+    text-align: left;
+}
+
+/* Estilo padrão do botão */
+.botao-contato {
+    background-color: #00ff41; /* Verde Matrix */
+    color: #121212;            /* Texto escuro para contrastar */
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;           /* Faz aparecer a "mãozinha" do mouse */
+    transition: all 0.3s ease; /* Faz a mudança de cor ser suave, não brusca */
+    text-transform: uppercase;
+}
+
+/* O "Pulo do Gato": Efeito quando passa o mouse (Hover) */
+.botao-contato:hover {
+    background-color: #00d4ff; /* Muda para Azul Neon */
+    color: #ffffff;            /* Texto fica branco */
+    transform: scale(1.05);    /* Dá um leve "zoom" no botão */
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.6); /* Brilho neon */
+}/* --- CONFIGURAÇÃO PARA CELULAR --- */
+@media (max-width: 600px) {
+    body {
+        margin: 20px; /* Reduz a margem para sobrar mais espaço na tela pequena */
+        text-align: center; /* Centraliza o texto para ficar mais harmônico no mobile */
+    }
+
+    h1 {
+        font-size: 24px; /* Diminui o título para não ocupar a tela toda */
+    }
+
+    ul {
+        padding: 15px; /* Comprime a lista de hardware */
+        text-align: left; /* Mantém a lista alinhada à esquerda para leitura */
+    }
+
+    .foto-hardware {
+        max-width: 100%; /* A foto nunca vai "vazar" para fora da tela */
+        margin: 0 auto;  /* Centraliza a imagem */
+    }
+
+    .botao-contato {
+        width: 100%; /* O botão ocupa a largura toda do celular, facilitando o clique com o polegar */
+    }
+}footer {
+    margin-top: 50px;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+footer p {
+    font-size: 14px;
+    color: #888;
+}
+
+.links-sociais a {
+    color: #00d4ff;
+    text-decoration: none; /* Tira o sublinhado padrão do link */
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.links-sociais a:hover {
+    color: #00ff41; /* Muda para o verde quando passa o mouse */
+    text-decoration: underline;
+}
